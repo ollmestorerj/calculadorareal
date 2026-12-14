@@ -4741,7 +4741,7 @@ window.addEventListener('unhandledrejection', function(ev){
 const AULAS_MODULOS = [
   {
     badge: "BLOCO 1", cor: "#ea580c",
-    titulo: "Estrutura", contagem: "16 aulas",
+    titulo: "Estrutura", contagem: "17 aulas",
     grupos: [
       { nome: null, aulas: [
         { titulo: "Introdução", desc: "Abertura do curso e ponto de partida da jornada.", url: "https://drive.google.com/file/d/1QGcdDIs0qI2C7rSwKufturU_rS7zMHl9/view", tipo: 'video' },
@@ -4758,6 +4758,7 @@ const AULAS_MODULOS = [
         { titulo: "Abrindo o MEI", desc: "Passo a passo prático para abrir o MEI.", url: "https://drive.google.com/file/d/1_qkzN6ig36ve6sGB_qvDIMYpwSvf_3yX/view", tipo: 'video' },
         { titulo: "Logísticas", desc: "Correios, Agências, Coleta, Flex e Full — as 5 modalidades explicadas.", url: "https://drive.google.com/file/d/13eTE2bZ2GodF7djAXrIvh-ZWKqYQWIo5/view", tipo: 'video' },
         { titulo: "Criando a Conta", desc: "Configuração da conta do Mercado Livre com mentalidade de empresa.", url: "https://drive.google.com/file/d/1MxS-iyJTk4q7yZZQCkscF97V_ngZbf2V/view", tipo: 'video' },
+        { titulo: "Ativar o Flex", desc: "Como ativar o Mercado Envios Flex na sua conta.", url: "https://drive.google.com/file/d/13oGXuzhkCEKTYFMc5iYTy7mkRvsm_15F/view", tipo: 'video' },
         { titulo: "Programa Decola", desc: "Reputação e o programa de aceleração do Mercado Livre.", url: "https://drive.google.com/file/d/1Go4c1-5PXHTLZ7BTCAuBX_8Vb1wKOZdc/view", tipo: 'video' },
         { titulo: "Criando Anúncio pra Ativar o Decola", desc: "Aplicando na prática o que ativa o programa de reputação.", url: "https://drive.google.com/file/d/1gA_q5XMocjzd_FDYTQTRRKoP4_5Ywqr2/view", tipo: 'video' },
       ]},
@@ -4765,7 +4766,7 @@ const AULAS_MODULOS = [
   },
   {
     badge: "BLOCO 2", cor: "#7c3aed",
-    titulo: "O que Vender", contagem: "9 itens",
+    titulo: "O que Vender", contagem: "10 itens",
     grupos: [
       { nome: "Demanda", aulas: [
         { titulo: "Triângulo da Viabilidade — Demanda", desc: "Apresentação de apoio: premissas, indicadores e pesquisa de mercado.", url: "https://drive.google.com/file/d/1XskxK1YdCyj4oSL5wdQIssjS23qFBAQN/view", tipo: 'doc' },
@@ -4773,6 +4774,7 @@ const AULAS_MODULOS = [
         { titulo: "Entendendo o que é Demanda", desc: "O conceito de demanda e por que ele decide se um produto vale a pena vender.", url: "https://drive.google.com/file/d/1e2XBPgn1dnHeD1fSM49Q6s1I-E1V_1M_/view", tipo: 'video' },
         { titulo: "Como Achar Fornecedores", desc: "Onde e como encontrar fornecedores confiáveis para o seu produto.", url: "https://drive.google.com/file/d/1tcbs4uAfpf2GWiIHmAJsIqRKp5PVUTNQ/view", tipo: 'video' },
         { titulo: "Prática de Demanda", desc: "Aplicando o conceito de demanda em produtos reais.", url: "https://drive.google.com/file/d/1_07MnoTAWL-kX0p2zpZ28SuDrrZ0la7r/view", tipo: 'video' },
+        { titulo: "INPI", desc: "Registro de marca no INPI.", url: "https://drive.google.com/file/d/1S-8BsN7x78VxJwijmrBo-CS_GSy6HLj5/view", tipo: 'video' },
       ]},
       { nome: "Pricing", aulas: [
         { titulo: "Precificação — Teoria", desc: "A teoria por trás da precificação antes de colocar a mão na massa.", url: "https://drive.google.com/file/d/13azgqD2OnD5bfd8bPhMRWS-uj7ZZE5mJ/view", tipo: 'video' },
@@ -4786,13 +4788,14 @@ const AULAS_MODULOS = [
   },
   {
     badge: "BLOCO 3", cor: "#ea580c",
-    titulo: "Como Vender", contagem: "8 aulas",
+    titulo: "Como Vender", contagem: "9 aulas",
     grupos: [
       { nome: null, aulas: [
         { titulo: "Passo a Passo do Anúncio", desc: "O passo a passo para montar um anúncio no Mercado Livre.", url: "https://drive.google.com/file/d/11rA5vS7rpIslEC4r3-147VzV2u7LLlTK/view", tipo: 'video' },
         { titulo: "Anúncio Campeão", desc: "Como montar um anúncio pronto pra vender no Mercado Livre.", url: "https://drive.google.com/file/d/1LqBSIV-OQab2P_Qr5n3jBgS3xtbMdIWZ/view", tipo: 'video' },
         { titulo: "Preenchendo os Dados Fiscais do Anúncio", desc: "Como preencher a parte fiscal do anúncio no Mercado Livre.", url: "https://drive.google.com/file/d/1o3LmOct6Sh37Z1fu3NUXUFB90EuDTNyt/view", tipo: 'video' },
         { titulo: "Execução, Ajuste, Medição", desc: "O ciclo de executar, ajustar e medir os resultados.", url: "https://drive.google.com/file/d/1ofoYDRdgNezYrQCGa83zim2_8g3AVVk_/view", tipo: 'video' },
+        { titulo: "Publicidade na Calculadora", desc: "Como usar a área de Publicidade da Calculadora para acompanhar seus anúncios.", url: "https://drive.google.com/file/d/1vCgh5hXOGoee-puZ9ruEnR-1-_J3qWYA/view", tipo: 'video' },
         { titulo: "Despachando a Venda", desc: "O que fazer quando a venda cai: separar, embalar e despachar o pedido.", url: "https://drive.google.com/file/d/1FfUOGybRbBV6ASRags95EqzRHpaluPVj/view", tipo: 'video' },
         { titulo: "Montando o Envio Full", desc: "Como montar e mandar o envio para o Full do Mercado Livre.", url: "https://drive.google.com/file/d/1r7aGnZoDZ_FGMTGc3BU2ppwuLlG1yD98/view", tipo: 'video' },
         { titulo: "Acelerador Real", desc: "Conheça o Acelerador Real.", url: "https://drive.google.com/file/d/1fauitsrV3hGK6puqcq3xNmYA6GFIOqkN/view", tipo: 'video' },
